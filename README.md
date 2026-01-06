@@ -6,7 +6,7 @@
 ### Basic Dump (No Unhooking)
 
 ```bash
-# Creates proc_<PID>.dmp in current directory
+# help function 
 MemoryGlass.exe
 
 # Custom filename
