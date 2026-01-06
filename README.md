@@ -1,4 +1,4 @@
-﻿# [Blog for technical overview](https://www.undefinedbehaviors.com/)
+﻿# [Blog for technical overview](https://www.undefinedbehaviors.com/ntapi)
 
 
 ## Usage Examples
